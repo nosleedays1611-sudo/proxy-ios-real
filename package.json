@@ -1,0 +1,23 @@
+{
+  "name": "proxy-ios-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site e servidor do PROXY iOS",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "build": "node --check server.js && node build.js",
+    "check": "node --check server.js && node --check tests/integration.js",
+    "test": "node tests/integration.js"
+  },
+  "engines": {
+    "node": ">=26"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^4.22.1",
+    "express-rate-limit": "^8.2.1",
+    "helmet": "^8.1.0"
+  }
+}
